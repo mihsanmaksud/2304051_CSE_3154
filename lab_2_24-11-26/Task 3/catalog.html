@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechZone - Product Catalogue</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            background-color: #f4f7fb;
+            color: #263238;
+        }
+
+        header {
+            background-color: #102a43;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            margin-bottom: 5px;
+            font-size: 36px;
+        }
+
+        header p {
+            color: #cbd5e1;
+        }
+
+        main {
+            max-width: 950px;
+            margin: 25px auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #075985;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+        }
+
+        a {
+            color: #0369a1;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .product-image {
+            width: 100%;
+            max-width: 420px;
+            height: 280px;
+            object-fit: contain;
+            display: block;
+            margin: 20px auto;
+            background-color: #f8fafc;
+            border-radius: 8px;
+        }
+
+        .price {
+            font-size: 21px;
+            font-weight: bold;
+            color: #15803d;
+        }
+
+        .old-price {
+            color: #777;
+            font-size: 16px;
+            font-weight: normal;
+        }
+
+        .product-section {
+            scroll-margin-top: 15px;
+        }
+
+        .back-to-top {
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #102a43;
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        footer a {
+            color: #7dd3fc;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                padding: 12px;
+            }
+
+            section {
+                padding: 18px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <!-- Shop Header -->
+    <header>
+        <h1>TechZone</h1>
+        <p>Your Trusted Gadget Store in Rajshahi</p>
+        <p>Quality Technology, Affordable Prices!</p>
+    </header>
+
+    <main>
+
+        <!-- Table of Contents -->
+        <section id="table-of-contents">
+            <h2>Table of Contents</h2>
+
+            <ol>
+                <li><a href="#product-1">Laptop - HP Pavilion 15</a></li>
+                <li><a href="#product-2">Smartphone - Samsung Galaxy A55</a></li>
+                <li><a href="#product-3">Wireless Earbuds - Realme Buds Air</a></li>
+                <li><a href="#product-4">Power Bank - Anker 20000mAh</a></li>
+                <li><a href="#how-to-order">How to Order</a></li>
+            </ol>
+        </section>
+
+
+        <!-- Product 1: Laptop -->
+        <section class="product-section">
+
+            <h2 id="product-1">1. Laptop - HP Pavilion 15</h2>
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=900"
+                alt="HP Pavilion style laptop on a desk"
+                width="420"
+                height="280"
+            >
+
+            <p class="price">
+                Price: &#2547;79,500
+                <span class="old-price">
+                    <del>&#2547;85,000</del>
+                </span>
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt><strong>Processor:</strong></dt>
+                <dd>Intel Core i5 12th Generation</dd>
+
+                <dt><strong>RAM:</strong></dt>
+                <dd>8GB DDR4</dd>
+
+                <dt><strong>Storage:</strong></dt>
+                <dd>512GB SSD</dd>
+
+                <dt><strong>Display:</strong></dt>
+                <dd>15.6-inch Full HD Display</dd>
+
+                <dt><strong>Battery:</strong></dt>
+                <dd>Up to 8 hours</dd>
+            </dl>
+
+            <h3>Key Features</h3>
+
+            <ul>
+                <li>Fast performance for everyday work.</li>
+                <li>Suitable for:
+                    <ul>
+                        <li>Students and online classes</li>
+                        <li>Office and business work</li>
+                        <li>Programming and browsing</li>
+                    </ul>
+                </li>
+                <li>Lightweight and stylish design.</li>
+            </ul>
+
+            <p>Display resolution: 1920 × 1080 pixels.</p>
+
+            <a class="back-to-top" href="#table-of-contents">
+                Back to Top ↑
+            </a>
+
+        </section>
+
+
+        <!-- Product 2: Smartphone -->
+        <section class="product-section">
+
+            <h2 id="product-2">2. Smartphone - Samsung Galaxy A55</h2>
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=900"
+                alt="Modern Samsung style smartphone"
+                width="420"
+                height="280"
+            >
+
+            <p class="price">
+                Price: &#2547;32,900
+                <span class="old-price">
+                    <del>&#2547;35,500</del>
+                </span>
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt><strong>Processor:</strong></dt>
+                <dd>Exynos Octa-Core Processor</dd>
+
+                <dt><strong>RAM:</strong></dt>
+                <dd>8GB RAM</dd>
+
+                <dt><strong>Storage:</strong></dt>
+                <dd>128GB Internal Storage</dd>
+
+                <dt><strong>Camera:</strong></dt>
+                <dd>50MP Main Camera</dd>
+
+                <dt><strong>Battery:</strong></dt>
+                <dd>5000mAh Battery</dd>
+
+                <dt><strong>Display:</strong></dt>
+                <dd>6.6-inch Super AMOLED Display</dd>
+            </dl>
+
+            <h3>Key Features</h3>
+
+            <ul>
+                <li>High-quality camera performance.</li>
+                <li>Modern features:
+                    <ul>
+                        <li>Fingerprint security</li>
+                        <li>Fast charging support</li>
+                        <li>5G connectivity</li>
+                    </ul>
+                </li>
+                <li>Long-lasting battery life.</li>
+            </ul>
+
+            <p>Battery technology: Lithium-ion with optimized power consumption.</p>
+
+            <a class="back-to-top" href="#table-of-contents">
+                Back to Top ↑
+            </a>
+
+        </section>
+
+
+        <!-- Product 3: Earbuds -->
+        <section class="product-section">
+
+            <h2 id="product-3">3. Wireless Earbuds - Realme Buds Air</h2>
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=900"
+                alt="Wireless Bluetooth earbuds with charging case"
+                width="420"
+                height="280"
+            >
+
+            <p class="price">
+                Price: &#2547;3,200
+                <span class="old-price">
+                    <del>&#2547;3,800</del>
+                </span>
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt><strong>Connectivity:</strong></dt>
+                <dd>Bluetooth 5.3</dd>
+
+                <dt><strong>Battery:</strong></dt>
+                <dd>Up to 25 hours with charging case</dd>
+
+                <dt><strong>Microphone:</strong></dt>
+                <dd>Built-in HD Microphone</dd>
+
+                <dt><strong>Charging:</strong></dt>
+                <dd>USB Type-C</dd>
+
+                <dt><strong>Design:</strong></dt>
+                <dd>Lightweight and comfortable</dd>
+            </dl>
+
+            <h3>Key Features</h3>
+
+            <ul>
+                <li>Clear and balanced sound quality.</li>
+                <li>Useful functions:
+                    <ul>
+                        <li>Touch control</li>
+                        <li>Noise reduction for calls</li>
+                        <li>Automatic pairing</li>
+                    </ul>
+                </li>
+                <li>Comfortable for daily use.</li>
+            </ul>
+
+            <p>Enjoy wireless music and convenient hands-free calling.</p>
+
+            <a class="back-to-top" href="#table-of-contents">
+                Back to Top ↑
+            </a>
+
+        </section>
+
+
+        <!-- Product 4: Power Bank -->
+        <section class="product-section">
+
+            <h2 id="product-4">4. Power Bank - Anker 20000mAh</h2>
+
+            <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1564286027156-9ad736dfbbbb?auto=format&fit=crop&w=900&q=80"
+                alt="Portable power bank for charging mobile devices"
+                width="420"
+                height="280"
+            >
+
+            <p class="price">
+                Price: &#2547;2,100
+                <span class="old-price">
+                    <del>&#2547;2,500</del>
+                </span>
+            </p>
+
+            <h3>Specifications</h3>
+
+            <dl>
+                <dt><strong>Capacity:</strong></dt>
+                <dd>20000mAh</dd>
+
+                <dt><strong>Output:</strong></dt>
+                <dd>22.5W Fast Charging</dd>
+
+                <dt><strong>Input:</strong></dt>
+                <dd>USB Type-C</dd>
+
+                <dt><strong>Ports:</strong></dt>
+                <dd>USB-A and USB-C</dd>
+
+                <dt><strong>Battery Type:</strong></dt>
+                <dd>Lithium Polymer</dd>
+            </dl>
+
+            <h3>Key Features</h3>
+
+            <ul>
+                <li>High-capacity portable charging.</li>
+                <li>Charging options:
+                    <ul>
+                        <li>Smartphones</li>
+                        <li>Wireless accessories</li>
+                        <li>Other USB-powered devices</li>
+                    </ul>
+                </li>
+                <li>Compact and travel-friendly design.</li>
+            </ul>
+
+            <p>Designed to keep your devices powered throughout the day.</p>
+
+            <a class="back-to-top" href="#table-of-contents">
+                Back to Top ↑
+            </a>
+
+        </section>
+
+
+        <!-- How to Order Section -->
+        <section id="how-to-order">
+
+            <h2>How to Order</h2>
+
+            <p>
+                Follow these simple steps to purchase your favourite
+                gadgets from TechZone.
+            </p>
+
+            <ol>
+                <li>Browse our product catalogue.</li>
+
+                <li>Select your desired product.
+                    <ol type="a">
+                        <li>Check the product specifications.</li>
+                        <li>Compare the available prices.</li>
+                        <li>Choose the product that suits your needs.</li>
+                    </ol>
+                </li>
+
+                <li>Contact our shop using the telephone or email.</li>
+
+                <li>Confirm your order and delivery details.</li>
+
+                <li>Complete your payment and receive your product.</li>
+            </ol>
+
+            <p>
+                Thank you for choosing TechZone!
+            </p>
+
+            <a class="back-to-top" href="#table-of-contents">
+                Back to Top ↑
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>TechZone</h2>
+
+        <p>
+            Address: Shop Address, Rajshahi, Bangladesh
+        </p>
+
+        <p>
+            Phone:
+            <a href="tel:+8801XXXXXXXXX">+8801XXXXXXXXX</a>
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:info@techzone.example">
+                info@techzone.example
+            </a>
+        </p>
+
+        <p>
+            &copy; 2026 TechZone. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
