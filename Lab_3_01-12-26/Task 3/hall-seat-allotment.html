@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>RUET Hall Application Form</title>
+</head>
+
+<body>
+
+    <header align="center">
+
+        <h1>Rajshahi University of Engineering &amp; Technology</h1>
+
+        <h2>Hall Application Form</h2>
+
+        <p>Rajshahi-6204, Bangladesh</p>
+
+        <hr>
+
+    </header>
+
+
+    <form action="application-confirm.html" method="get">
+
+        <fieldset>
+
+            <legend><b>A. Applicant Details</b></legend>
+
+            <p>
+                Full Name:
+                <input type="text" name="fullname" minlength="3" required>
+            </p>
+
+            <p>
+                Roll Number:
+                <input type="text" name="roll" pattern="[0-9]{7}"
+                title="Enter exactly 7 digits" required>
+            </p>
+
+            <p>
+                Department:
+
+                <select name="department" required>
+
+                    <option value="">-- Select Department --</option>
+                    <option>ETE</option>
+                    <option>EEE</option>
+                    <option>CSE</option>
+                    <option>ECE</option>
+                    <option>CE</option>
+                    <option>ME</option>
+                    <option>IPE</option>
+                    <option>GCE</option>
+                    <option>MTE</option>
+                    <option>MSE</option>
+                    <option>CFPE</option>
+                    <option>BECM</option>
+                    <option>URP</option>
+                    <option>Architecture</option>
+
+                </select>
+            </p>
+
+            <p>
+                Date of Birth:
+
+                <input type="date" name="dob"
+                min="1985-01-01" max="2008-12-01" required>
+            </p>
+
+            <p>
+                Mobile Number:
+
+                <input type="tel" name="mobile"
+                pattern="01[0-9]{9}"
+                title="Enter 11 digits starting with 01" required>
+            </p>
+
+            <p>
+                Upload Photo:
+
+                <input type="file" name="photo"
+                accept=".jpg,.jpeg,.png" required>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend><b>B. Permanent Address</b></legend>
+
+            <p>
+                Division:
+
+                <select name="division" required>
+
+                    <option value="">-- Select Division --</option>
+                    <option>Barishal</option>
+                    <option>Chattogram</option>
+                    <option>Dhaka</option>
+                    <option>Khulna</option>
+                    <option>Mymensingh</option>
+                    <option>Rajshahi</option>
+                    <option>Rangpur</option>
+                    <option>Sylhet</option>
+
+                </select>
+            </p>
+
+            <p>
+                Permanent Address:
+                <br>
+
+                <textarea name="address" rows="4" cols="40"
+                maxlength="250" required></textarea>
+            </p>
+
+            <p>
+                Distance from RUET (KM):
+
+                <input type="number" name="distance"
+                min="0" max="1000" required>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend><b>C. Academic Results</b></legend>
+
+            <table border="1" cellpadding="8" cellspacing="0">
+
+                <caption><b>Academic Qualification</b></caption>
+
+                <tr>
+                    <th>Examination</th>
+                    <th>Board / Institution</th>
+                    <th>Passing Year</th>
+                    <th>GPA / CGPA</th>
+                </tr>
+
+                <tr>
+                    <td>SSC</td>
+
+                    <td>
+                        <input type="text" name="ssc_board"
+                        aria-label="SSC Board" required>
+                    </td>
+
+                    <td>
+                        <input type="number" name="ssc_year"
+                        aria-label="SSC Passing Year" required>
+                    </td>
+
+                    <td>
+                        <input type="number" name="ssc_gpa"
+                        aria-label="SSC GPA" step="0.01" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>HSC</td>
+
+                    <td>
+                        <input type="text" name="hsc_board"
+                        aria-label="HSC Board" required>
+                    </td>
+
+                    <td>
+                        <input type="number" name="hsc_year"
+                        aria-label="HSC Passing Year" required>
+                    </td>
+
+                    <td>
+                        <input type="number" name="hsc_gpa"
+                        aria-label="HSC GPA" step="0.01" required>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>B.Sc. (So Far)</td>
+
+                    <td>
+                        <input type="text" name="bsc_institution"
+                        aria-label="BSc Institution" required>
+                    </td>
+
+                    <td>
+                        <input type="number" name="bsc_year"
+                        aria-label="BSc Passing Year" required>
+                    </td>
+
+                    <td>
+                        <input type="number" name="bsc_cgpa"
+                        aria-label="BSc CGPA" step="0.01" required>
+                    </td>
+                </tr>
+
+            </table>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend><b>D. Hall Preference</b></legend>
+
+            <p><b>Preferred Hall:</b></p>
+
+            <input type="radio" name="hall" value="Selim Hall" required>
+            Shahid Lt. Selim Hall
+            <br>
+
+            <input type="radio" name="hall" value="Hamid Hall">
+            Shahid Abdul Hamid Hall
+            <br>
+
+            <input type="radio" name="hall" value="Shahidul Islam Hall">
+            Shahid Shahidul Islam Hall
+            <br>
+
+            <input type="radio" name="hall" value="Zia Hall">
+            Shahid President Ziaur Rahman Hall
+            <br>
+
+            <input type="radio" name="hall" value="Tin Shed Hall">
+            Tin Shed Hall
+            <br>
+
+            <input type="radio" name="hall" value="Ladies Hall">
+            Ladies Hall
+
+            <hr>
+
+            <p><b>Facilities Needed:</b></p>
+
+            <input type="checkbox" name="facilities" value="WiFi">
+            Wi-Fi
+            <br>
+
+            <input type="checkbox" name="facilities" value="Reading Room">
+            Reading Room
+            <br>
+
+            <input type="checkbox" name="facilities" value="Laundry">
+            Laundry
+            <br>
+
+            <input type="checkbox" name="facilities" value="Dining">
+            Dining Facility
+
+            <p>
+                Preferred Move-in Date:
+
+                <input type="date" name="movein" required>
+            </p>
+
+            <p>
+                Reason for Applying:
+                <br>
+
+                <textarea name="reason" rows="4" cols="40"
+                minlength="20" required></textarea>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <input type="hidden" name="form_version" value="1.0">
+
+        <p>
+            <input type="checkbox" name="declaration"
+            value="Accepted" required>
+
+            I declare that all the information provided above
+            is true and correct.
+        </p>
+
+        <div align="center">
+
+            <button type="submit">Submit Application</button>
+
+            &nbsp;&nbsp;
+
+            <button type="reset">Clear Form</button>
+
+        </div>
+
+    </form>
+
+
+    <hr>
+
+    <footer align="center">
+
+        <p>
+            Rajshahi University of Engineering &amp; Technology
+        </p>
+
+    </footer>
+
+</body>
+</html>
